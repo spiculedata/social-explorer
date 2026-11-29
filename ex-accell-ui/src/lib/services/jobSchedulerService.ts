@@ -17,7 +17,6 @@ export interface JobScheduleRequest {
 		minPostDate?: string;
 		dateBetweenMin?: string;
 		dateBetweenMax?: string;
-		tdlibDatabaseUrls?: string[];
 		maxPages?: number;
 		skipMedia?: boolean;
 		timeAgo?: string;
